@@ -9,7 +9,7 @@ For example:
 
 |Input| Result|
 |-----|-------|
-|3 | -- |
+|3 |
 |Moscow|Berlin|
 |Washington|Moscow|
 |Berlin|Washington|
