@@ -73,3 +73,30 @@ for i in range(n):
     d[second] = first
 print(d[input()])
 ```
+
+# «Страны и города»
+Дан список стран и городов каждой страны. Затем даны названия городов. Для каждого города укажите, в какой стране он находится.
+Программа получает на вход количество стран N. Далее идет N строк, каждая строка начинается с названия страны, затем идут названия городов этой страны. В следующей строке записано число M, далее идут M запросов — названия каких-то M городов, перечисленных выше.
+Для каждого из запроса выведите название страны, в котором находится данный город.
+
+For example:
+|Input| Result|
+|-----|-------|
+2|Ukraine
+Russia Moscow Petersburg Novgorod Kaluga|Russia 
+Ukraine Kiev Odessa|Russia 
+3|
+Odessa|
+Moscow|
+Novgorod|
+
+```python
+motherland = {}
+for i in range(int(input())):
+    country, *cities = input().split()
+    for city in cities:
+        motherland[city] = country
+
+for i in range(int(input())):
+    print(motherland[input()])
+```
