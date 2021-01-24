@@ -51,3 +51,25 @@ known_by_everyone, known_by_someone = set.intersection(*students), set.union(*st
 print(len(known_by_everyone), *sorted(known_by_everyone), sep='\n')
 print(len(known_by_someone), *sorted(known_by_someone), sep='\n')
 ```
+
+# «Словарь синонимов» 
+Вам дан словарь, состоящий из пар слов. Каждое слово является синонимом к парному ему слову. Все слова в словаре различны. Для одного данного слова определите его синоним.
+Программа получает на вход количество пар синонимов N. Далее следует N строк, каждая строка содержит ровно два слова-синонима. После этого следует одно слово.
+Программа должна вывести синоним к данному слову.
+
+For example:
+|Input| Result|
+|-----|-------|
+1|
+beep Car|beep 
+Car|
+
+```python
+n = int(input())
+d = {}
+for i in range(n):
+    first, second = input().split()
+    d[first] = second
+    d[second] = first
+print(d[input()])
+```
